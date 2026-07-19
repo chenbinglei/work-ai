@@ -1,0 +1,31 @@
+page {
+	/* 明亮高端新能源服务：全局设计令牌 */
+	--ec-primary: #1E5EFF;
+	--ec-primary-soft: #EAF1FF;
+	--ec-energy: #15CFA6;
+	--ec-energy-soft: #E7F9F4;
+	--ec-warning: #F59E0B;
+	--ec-danger: #F05252;
+	--ec-page: #F4F8FC;
+	--ec-surface: #FFFFFF;
+	--ec-text: #17233A;
+	--ec-text-secondary: #7B8798;
+	--ec-text-tertiary: #A4AFBE;
+	--ec-border: #E7EDF5;
+	--ec-radius-sm: 12rpx;
+	--ec-radius-md: 24rpx;
+	--ec-radius-lg: 32rpx;
+	height: 100%;
+	font-size: 28rpx;
+	color: var(--ec-text);
+	background-color: var(--ec-page);
+}
+
+uni-toast {
+	z-index: 10000;
+}
+
+.status_bar {
+	width: 100%;
+	height: var(--status-bar-height);
+}

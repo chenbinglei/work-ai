@@ -1,0 +1,18 @@
+# macOS / editor state
+.DS_Store
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Local dependencies and generated builds
+node_modules/
+unpackage/
+tmp/
+
+# Local visual-review captures may contain account/order information
+artifacts/
+
+# WeChat Developer Tools machine-local settings
+project.private.config.json
+
