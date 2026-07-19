@@ -541,4 +541,4 @@
 
 先执行**阶段 0：建立 Git 可回滚基线 + 生成路由可达性/删除清单 + 完整编译留档**。这是后续删除隐藏页面和继续主链路改版的安全前提。阶段 0 验证通过后，下一页固定为 `firstPackage/pages/startDisAndcharging.vue` 及其启动等待组件。
 
-阶段 0 进度（2026-07-19）：已生成 `docs/route-deletion-manifest.md`，HBuilderX 5.15 微信小程序编译成功，结果记录于 `docs/build-baseline-2026-07-19.md`；已配置 `.gitignore` 排除依赖、编译产物、本机配置及可能含业务信息的审查截图。远端提交暂待 GitHub CLI 登录完成，登录前不执行任何删除。
+阶段 0 完成（2026-07-19）：已生成 `docs/route-deletion-manifest.md`，HBuilderX 5.15 微信小程序编译成功，结果记录于 `docs/build-baseline-2026-07-19.md`；已配置 `.gitignore` 排除依赖、编译产物、本机配置及可能含业务信息的审查截图；本地仓库已关联并推送到 `chenbinglei/work-ai` 的 `main` 分支。下一阶段进入 `firstPackage/pages/startDisAndcharging.vue` 及启动等待组件的只读视觉改版。

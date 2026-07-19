@@ -61,9 +61,9 @@ compiled app.json                    0044b926fa83949426b5556e810f31c7fcd9bc89aa1
 - [x] 生成正式路由可达性与删除清单
 - [x] HBuilderX 微信小程序完整编译成功
 - [x] 建立提交忽略与隐私边界
-- [ ] GitHub CLI 完成登录
+- [x] GitHub CLI 完成登录
 - [x] 初始化本地 Git、关联 `chenbinglei/work-ai`
 - [x] 提交本地完整基线
-- [ ] 推送基线到远端 `main`
+- [x] 推送基线到远端 `main`
 
-未完成远端推送前，不执行路由或页面删除。
+远端推送完成后，隐藏页面仍须按 `route-deletion-manifest.md` 的门禁分批清理，不允许一次性无验证删除。
